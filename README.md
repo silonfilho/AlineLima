@@ -1,87 +1,79 @@
-# AlineLima — Sewing Atelier
+# 🧵 AlineLima — Ateliê de Costura
 
-A responsive website developed for my mother's sewing atelier, designed to showcase her work, present her services, and make it easier for customers to get in touch.
+![Status](https://img.shields.io/badge/Status-Online-success)
+![Ano](https://img.shields.io/badge/Ano-2026-blue)
+![Deploy](https://img.shields.io/badge/Deploy-Render-46E3B7)
 
-**Live Website:** [alinelima.onrender.com](https://alinelima.onrender.com/)
+## 📖 Sobre o projeto
 
-## About the Project
+O **AlineLima — Ateliê de Costura** é um site institucional desenvolvido para divulgar os serviços de costura oferecidos por Aline Lima, facilitando o contato com clientes e fortalecendo a presença digital do seu negócio.
 
-AlineLima is a personal web development project created to establish an online presence for my mother's sewing business. The website highlights her work with dresses, custom garments, clothing alterations, and repairs, offering visitors a simple and accessible way to explore the atelier's services.
+O projeto surgiu de uma motivação pessoal: utilizar meus conhecimentos em programação e desenvolvimento web para ajudar minha mãe a divulgar seu trabalho e ampliar as oportunidades de crescimento do seu ateliê.
 
-The project combines a clean, responsive interface with a visual identity inspired by the art of sewing. Every detail was designed to reflect the atelier's personality, creating a digital experience that feels welcoming, elegant, and connected to its craftsmanship.
+Mais do que um projeto de desenvolvimento web, esta iniciativa representa a aplicação da tecnologia em benefício de um pequeno empreendimento familiar.
 
-## Features
+## 🌐 Acesse o site
 
-- **Responsive Design:** Optimized for desktop computers, tablets, and mobile devices.
-- **Service Showcase:** Displays sewing services through interactive gallery and list views.
-- **Service Details:** Allows visitors to explore descriptions of the services offered.
-- **WhatsApp Integration:** Provides direct communication with the atelier for inquiries, appointments, and service requests.
-- **Instagram Integration:** Connects visitors to the atelier's official Instagram profile.
-- **Custom Visual Identity:** Incorporates garment sketches, sewing patterns, fabric-inspired illustrations, and a signature green leaf from the atelier's branding.
-- **Subtle Animations:** Includes stitching-inspired effects while respecting reduced-motion accessibility preferences.
-- **Payment Information:** Displays the accepted payment methods, Pix and cash.
-- **Lightweight Architecture:** Runs entirely in the browser without requiring external frameworks, a backend, or a database.
+[**Conheça o Ateliê Aline Lima**](https://alinelima.onrender.com/)
 
-## Technologies Used
+## ✂️ Serviços apresentados
 
-The website was developed using three core web technologies:
+| Serviço | Descrição |
+|---|---|
+| Vestidos | Confecção de vestidos personalizados. |
+| Sob medida | Produção de peças conforme as medidas e preferências do cliente. |
+| Ajustes | Alterações de barras, mangas e caimento. |
+| Reparos | Consertos e recuperação de peças de vestuário. |
 
-- **HTML5** — Provides the structure and content of the website.
-- **CSS3** — Handles responsive layouts, typography, colors, transitions, and animations.
-- **Vanilla JavaScript** — Powers interactive elements and user interactions without external libraries.
+## ⚙️ Funcionalidades
 
-All styles, scripts, and SVG illustrations are included in a single `index.html` file, keeping the project lightweight and easy to maintain.
+- Apresentação institucional do ateliê;
+- Catálogo interativo de serviços;
+- Alternância entre visualização em galeria e lista;
+- Ilustrações temáticas de costura;
+- Integração com o WhatsApp;
+- Redirecionamento para o Instagram comercial;
+- Apresentação das etapas de atendimento;
+- Informações sobre encomendas e formas de pagamento;
+- Navegação simplificada entre seções.
 
-## Design and Visual Identity
+## 🎨 Identidade visual
 
-The website's design is inspired by the creative process of sewing, combining delicate illustrations, subtle movements, and a carefully selected color palette.
+A interface foi desenvolvida com uma proposta visual delicada, minimalista e autoral, buscando transmitir cuidado, criatividade, profissionalismo e a essência do trabalho artesanal.
 
-Soft greens, muted rose tones, and light neutrals create a calm and elegant atmosphere. A green leaf inspired by the atelier's existing branding appears alongside its name and is also used as the website's favicon.
+O design valoriza elementos relacionados à costura, proporcionando uma experiência acolhedora e adequada à identidade do empreendimento.
 
-Garment illustrations, sewing patterns, and stitching animations reinforce the connection between the digital experience and the handmade work performed at the atelier.
+## 🎯 Objetivos do projeto
 
-The objective was to create a website that represents a real family business rather than relying on a generic commercial template.
+- Auxiliar no crescimento de um empreendimento familiar;
+- Fortalecer a presença digital do ateliê;
+- Ampliar a divulgação dos serviços;
+- Facilitar a comunicação entre clientes e o estabelecimento;
+- Aplicar conhecimentos de desenvolvimento web em uma necessidade real;
+- Demonstrar como a tecnologia pode contribuir para pequenos negócios;
+- Aprimorar conhecimentos de design e experiência do usuário.
 
-## Getting Started
+## 🚀 Hospedagem
 
-Since the project uses only HTML, CSS, and JavaScript, no installation, dependencies, or build process are required.
+O site está hospedado na plataforma Render e pode ser acessado publicamente, diretamente pelo navegador, sem necessidade de instalação.
 
-Clone the repository:
+## 📱 Redes sociais
 
-```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-```
+- Instagram: [@atelieralinelima](https://www.instagram.com/atelieralinelima/)
+- Website: [alinelima.onrender.com](https://alinelima.onrender.com/)
 
-Navigate to the project directory and open `index.html` in your preferred web browser.
+## 👨‍💻 Desenvolvedor
 
-The website will run locally without requiring a development server.
+**Silon Rodrigues da Silva Filho**
 
-## Deployment
+GitHub: [@silonfilho](https://github.com/silonfilho)
 
-The project is deployed using **Render** as a static website.
+## ❤️ Motivação pessoal
 
-Because it does not require server-side processing or a build step, it can also be hosted on other static hosting platforms, such as GitHub Pages, Netlify, or Vercel.
+Desenvolvi este projeto como uma forma de retribuir o esforço e a dedicação da minha mãe, utilizando aquilo que sei fazer para contribuir com aquilo que ela faz.
 
-**Access the live website:**
-
-https://alinelima.onrender.com/
-
-## Contact and Payments
-
-Visitors can contact the atelier directly through WhatsApp to ask questions, discuss garment customization, or request alterations and repairs.
-
-The website also provides access to the atelier's Instagram profile, where customers can follow its work and updates.
-
-Accepted payment methods include **Pix and cash**. All payment arrangements are handled directly with the atelier. The website does not process online transactions.
-
-## Project Purpose
-
-AlineLima was developed as both a practical web development project and a way to support my mother's business.
-
-Beyond creating a functional website, the goal was to translate the identity of her sewing atelier into a digital space that reflects the care, creativity, and dedication behind her work.
-
-This project represents the connection between technology, craftsmanship, and family, showing how web development can help small businesses build a meaningful online presence.
+Acredito que a tecnologia pode transformar pequenos negócios, criar oportunidades e valorizar o trabalho das pessoas que fazem parte da nossa história.
 
 ---
 
-**Developed with care for AlineLima — Sewing Atelier.**
+**Desenvolvido por Silon Filho — Tecnologia com propósito.**
