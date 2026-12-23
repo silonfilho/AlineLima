@@ -2,7 +2,7 @@
 
 ![Status](https://img.shields.io/badge/Status-Online-success)
 ![Ano](https://img.shields.io/badge/Ano-2026-blue)
-![Deploy](https://img.shields.io/badge/Deploy-Render-46E3B7)
+![Deploy](https://img.shields.io/badge/Deploy-Cloudflare-F38020)
 
 ## 📖 Sobre o projeto
 
@@ -14,7 +14,7 @@ Mais do que um projeto de desenvolvimento web, esta iniciativa representa a apli
 
 ## 🌐 Acesse o site
 
-[**Conheça o Ateliê Aline Lima**](https://alinelima.onrender.com/)
+[**Conheça o Ateliê Aline Lima**](https://alinelima.rodriguesfilhosilon.workers.dev/)
 
 ## ✂️ Serviços apresentados
 
@@ -55,12 +55,12 @@ O design valoriza elementos relacionados à costura, proporcionando uma experiê
 
 ## 🚀 Hospedagem
 
-O site está hospedado na plataforma Render e pode ser acessado publicamente, diretamente pelo navegador, sem necessidade de instalação.
+O site está hospedado no Cloudflare, publicado a partir da branch `main`, e pode ser acessado publicamente, diretamente pelo navegador, sem necessidade de instalação.
 
 ## 📱 Redes sociais
 
 - Instagram: [@atelieralinelima](https://www.instagram.com/atelieralinelima/)
-- Website: [alinelima.onrender.com](https://alinelima.onrender.com/)
+- Website: [alinelima.rodriguesfilhosilon.workers.dev](https://alinelima.rodriguesfilhosilon.workers.dev/)
 
 ## 👨‍💻 Desenvolvedor
 
