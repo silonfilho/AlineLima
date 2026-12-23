@@ -28,8 +28,8 @@ Mais do que um projeto de desenvolvimento web, esta iniciativa representa a apli
 ## ⚙️ Funcionalidades
 
 - Apresentação institucional do ateliê;
-- Catálogo interativo de serviços;
-- Alternância entre visualização em galeria e lista;
+- Vestido interativo: a cliente escolhe o comprimento e pede pelo WhatsApp;
+- Serviços com mensagem de WhatsApp própria para cada um;
 - Ilustrações temáticas de costura;
 - Integração com o WhatsApp;
 - Redirecionamento para o Instagram comercial;

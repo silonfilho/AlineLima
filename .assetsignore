@@ -1,0 +1,9 @@
+.git
+.gitignore
+.assetsignore
+.wrangler
+.design-lock
+.design-cache
+README.md
+wrangler.jsonc
+node_modules

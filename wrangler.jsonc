@@ -1,0 +1,7 @@
+{
+  // Site estático: o Cloudflare publica os arquivos desta pasta,
+  // menos os listados em .assetsignore.
+  "name": "alinelima",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "." }
+}
